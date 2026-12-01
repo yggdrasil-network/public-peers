@@ -7,7 +7,4 @@ Yggdrasil configuration file to peer with these nodes.
   * `tls://asia.deinfra.org:15015`
   * `quic://asia.deinfra.org:15015`
 
-* Singapore, Vultr operated by [evasil](https://github.com/evasil/), Dual Stack
-  * `tcp://yg-sin.magicum.net:23901`
-  * `tls://yg-sin.magicum.net:23900`
  
