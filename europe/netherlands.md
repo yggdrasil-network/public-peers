@@ -49,8 +49,8 @@ Yggdrasil configuration file to peer with these nodes.
   * `tcp://thatmaidguy.fvds.ru:7991`
 
 * Kerkrade, VPS, operated by [Fijxu (nadeko.net)](https://nadeko.net), 1Gbit/s, DualStack (IPv4+IPv6)
-  * `tcp://cirno.nadeko.net:44441`
-  * `tls://cirno.nadeko.net:44442`
+  * `tcp://daiyousei.nadeko.net:44441`
+  * `tls://daiyousei.nadeko.net:44442`
  
 * Amsterdam, RoyaleHosting VPS, public node, operated by [Orbit173](https://github.com/Orbit173), 1Gbit/s
   * `tls://nl1.route172.de:443?key=000000002643ae27bad63e2a81f1d30554ce9ea634f5990062a9e079e23593cd`
