@@ -86,9 +86,25 @@ Yggdrasil configuration file to peer with these nodes.
   * `tls://b.ygg.yt:443`
   * `tls://g.ygg.yt:443`
  
-* Frankfurt, DigitalOcean VPS, operated by [Octopixel](https://github.com/Octopixel40)
+* Frankfurt, Oracle free-tier VM, IPv4 & IPv6, operated by [Octopixel](https://github.com/Octopixel40)
   * `tls://des.8px.sk:4321`
   * `quic://des.8px.sk:4321`
  
-  * Bavaria, Germany, residential / Kabel Deutschland, operated by [adingbatponder](https://codeberg.org/adingbatponder)                                                                        
-    * `tls://reticulum.me:12393?key=a3d411280dfc350a4484aa3da5feb0407518c5820cbb011d5620347769b26665`    
+* Bavaria, Germany, residential / Kabel Deutschland, operated by [adingbatponder](https://codeberg.org/adingbatponder)
+  * `tls://reticulum.me:12393?key=a3d411280dfc350a4484aa3da5feb0407518c5820cbb011d5620347769b26665`    
+
+* Frankfurt, VPS public node operated by [weavedwires](https://github.com/weavedwires), IPv4 only
+  * `tcp://de.wwire.su:2230`
+  * `tls://de.wwire.su:2231`
+  * `quic://de.wwire.su:2232`
+  * `ws://de.wwire.su:2233`
+
+* Frankfurt, Kyonix Networks Ltd., operated by [eldritchT](https://eldritcht.fun)
+  * `tls://sb.eldritcht.fun:47736`
+  * `tcp://sb.eldritcht.fun:47737`
+
+* Germany, hosted on Netcup
+  * `tls://62.83.97.198:9443?key=c706b8ea6abbcaf935b32df2b1a8783564877389619f9d4322ad6edde86c6548`
+  * `quic://62.83.97.198:9443?key=c706b8ea6abbcaf935b32df2b1a8783564877389619f9d4322ad6edde86c6548`
+  * `tls://[2a03:4000:15:1631:18c2:6eff:fe0b:432c]:9443?key=c706b8ea6abbcaf935b32df2b1a8783564877389619f9d4322ad6edde86c6548`
+  * `quic://[2a03:4000:15:1631:18c2:6eff:fe0b:432c]:9443?key=c706b8ea6abbcaf935b32df2b1a8783564877389619f9d4322ad6edde86c6548`

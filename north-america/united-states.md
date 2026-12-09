@@ -17,6 +17,12 @@ Yggdrasil configuration file to peer with these nodes.
 * Los Angeles, ColoCrossing, IPv6-only
   * `quic://ip6.casa2.mywire.org:44443?key=000000003cb1cc50e05147fc548f6d1f78e7ffcdc67b456f9bb0db6f0a5e4723` 
 
+### Georgia
+
+* Atlanta, VPS, 1 Gbit/s, IPv4, operated by laerad
+  * `tls://us.laerad.top:54001?key=c81bc11f522837d2def65768a2593e30cdfa65de856fa129f1aa18e55ba3a484`
+  * `quic://us.laerad.top:54001?key=c81bc11f522837d2def65768a2593e30cdfa65de856fa129f1aa18e55ba3a484`
+
 ### Maryland
 
 * Rockville, MD, operated by [redcathode](https://redcatho.de) - 1 Gbit/s IPv4
@@ -116,6 +122,9 @@ Yggdrasil configuration file to peer with these nodes.
 * Lynnwood, WA, operated by [Ed Asriyan](https://asriyan.me)
   * `tcp://ygg1.asriyan.me:23672`
 
+* Mountlake Terrace, WA, operated by [Riley Watson](https://ryebreads.xyz)
+  * `quic://peer.ryebreads.xyz:12345`
+
 * Liberty Lake, WA operated by [jeff](https://github.com/majestrate).
   * `tls://23.184.48.86:1443`
   * `tls://[2602:fc24:18:7a42::1]:1443`
@@ -134,16 +143,17 @@ Yggdrasil configuration file to peer with these nodes.
   * `quic://ygg-wa.incognet.io:8885`
   * `ws://ygg-wa.incognet.io:8886`
 
+* Seattle, WA operated by [Christina Suaa](https://github.com/LEOcab)
+  * `tcp://scandic.us:2011`
+  * `tls://scandic.us:2012`
+  * `quic://scandic.us:2013`
+  * `ws://scandic.us:2014`
 
 ### New York
 
 * New York City, NY, VPS, operated by [Fijxu (nadeko.net)](https://nadeko.net), 1Gbit/s, DualStack (IPv4+IPv6)
   * `tcp://marisa.nadeko.net:44441`
   * `tls://marisa.nadeko.net:44442`
-
-* New York City, NY, VPS, operated by [Fijxu (nadeko.net)](https://nadeko.net), 200Mbit/s down, 800Mbit/s up, IPv4
-  * `tcp://kisume.nadeko.net:44441`
-  * `tls://kisume.nadeko.net:44442`
  
 ### Iowa
 * Council Bluffs, IA, axxa.dev, operated by [Adalbert Alexandru](https://axxa.dev)
