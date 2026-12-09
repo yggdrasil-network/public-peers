@@ -10,8 +10,12 @@ Yggdrasil configuration file to peer with these nodes.
 
 ### São Paulo
 
-* Jundiaí, consumer grade connection, operated by [UnderEu](https://mas.to/@UnderEu), IPv6-only
+* Jundiaí, consumer grade connection, operated by [UnderEu](https://mas.to/@UnderEu), IPv6-only, 100 Mb/s
   * `tcp://Yggdrasil.UnderEu.Net:37001`
   * `tls://Yggdrasil.UnderEu.Net:37002`
   * `quic://Yggdrasil.UnderEu.Net:37003`
   * `ws://Yggdrasil.UnderEu.Net:37004`
+
+* São Paulo, Oracle Cloud VPS, operated by [000yesnt](https://github.com/000yesnt), IPv6-only, 1 Gb/s
+  * `tcp://yggdrasil-br.dynv6.net:64040`
+  * `quic://yggdrasil-br.dynv6.net:64041`
