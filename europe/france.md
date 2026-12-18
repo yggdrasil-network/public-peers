@@ -31,3 +31,7 @@ Yggdrasil configuration file to peer with these nodes.
 
 * Roubaix, OVH SAS, NoireBE
   * `tls://46.105.80.168:56603`
+
+* near Lauterbourg, hosted on Contabo, operated by [Ed Asriyan](https://asriyan.me)
+  * `wss://ygg2.asriyan.me/ygg`
+  * `tls://ygg2.asriyan.me:8443`
