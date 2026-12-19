@@ -45,17 +45,12 @@ Yggdrasil configuration file to peer with these nodes.
   * `tcp://[2a14:1e00:1:f3c::]:65535`
   * `quic://[2a14:1e00:1:f3c::]:65535`
 
-* Amsterdam, public node, operated by [ThatMaidGuy](https://thatmaidguy.ru), 100 Mbit/s
-  * `tcp://thatmaidguy.fvds.ru:7991`
-
 * Kerkrade, VPS, operated by [Fijxu (nadeko.net)](https://nadeko.net), 1Gbit/s, DualStack (IPv4+IPv6)
   * `tcp://daiyousei.nadeko.net:44441`
   * `tls://daiyousei.nadeko.net:44442`
  
 * Amsterdam, RoyaleHosting VPS, public node, operated by [Orbit173](https://github.com/Orbit173), 1Gbit/s
   * `tls://nl1.route172.de:443?key=000000002643ae27bad63e2a81f1d30554ce9ea634f5990062a9e079e23593cd`
-  * `tcp://nl1.route172.de:65535?key=000000002643ae27bad63e2a81f1d30554ce9ea634f5990062a9e079e23593cd`
-  * `quic://nl1.route172.de:65535?key=000000002643ae27bad63e2a81f1d30554ce9ea634f5990062a9e079e23593cd`
  
 * Amsterdam, VPS, public node, operated by [oneeel5](https://github.com/oneeel5), 400 Mbit/s
   * `tls://5.252.118.13:443`
