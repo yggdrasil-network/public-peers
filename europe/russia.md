@@ -49,6 +49,14 @@ Add connection strings from the below list to the `Peers: []` section of your Yg
 * Saint Petersburg, home user public node, operated by [paulll](https://paulll.cc), *rate-limited to 200 Mbit/s IPv4/IPv6*
   * `tcp://box.paulll.cc:13337`
   * `tls://box.paulll.cc:13338`
+
+### Samara
+
+* Samara, home user public node, operated by [Dimoka113](https://i113d.ru), *rate-limited to 600 Mbit/s IPv4 only
+  * `tcp://server.i113d.ru:12631`
+  * `tls://server.i113d.ru:12632`
+  * `quic://server.i113d.ru:12633`
+  * `ws://server.i113d.ru:12634`
  
 ### Novosibirsk
 
