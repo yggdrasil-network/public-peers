@@ -7,3 +7,6 @@ Yggdrasil configuration file to peer with these nodes.
 
 * OVH operated by https://mboa.dev
   * `quic://scarlet.mboa.dev:3443`
+* OVH operated by https://nauseam.uk
+  * `quic://ygg.nauseam.uk:21212?key=e40124e804dd254f5db0a1a248e6bb843656d08066086bd63811d4176d5f997f`
+  * `tls://ygg.nauseam.uk:21212?key=e40124e804dd254f5db0a1a248e6bb843656d08066086bd63811d4176d5f997f`
